@@ -7298,6 +7298,22 @@ public final class Settings {
         public static final String SMART_5G = "smart_5g";
 
         /**
+         * Whether the HighTouchPollingRate is activated or not.
+         * 0 = off, 1 = on
+         * @hide
+         */
+        public static final String HIGH_TOUCH_POLLING_RATE_ENABLE =
+                "high_touch_polling_rate_enable";
+
+        /**
+         * Whether the HighTouchSensitivity is activated or not.
+         * 0 = off, 1 = on
+         * @hide
+         */
+        public static final String HIGH_TOUCH_SENSITIVITY_ENABLE =
+                "high_touch_sensitivity_enable";
+
+        /**
          * These are all public system settings
          *
          * @hide
@@ -7432,6 +7448,35 @@ public final class Settings {
             PRIVATE_SETTINGS.add(MOUSE_SCROLLING_ACCELERATION);
             PRIVATE_SETTINGS.add(MOUSE_SCROLLING_SPEED);
             PRIVATE_SETTINGS.add(POCKET_JUDGE);
+<<<<<<< HEAD
+=======
+            PRIVATE_SETTINGS.add(GESTURES_ENABLED);
+            PRIVATE_SETTINGS.add(GESTURE_DOUBLE_TAP);
+            PRIVATE_SETTINGS.add(GESTURE_SINGLE_TAP);
+            PRIVATE_SETTINGS.add(GESTURE_DRAW_V);
+            PRIVATE_SETTINGS.add(GESTURE_DRAW_INVERSE_V);
+            PRIVATE_SETTINGS.add(GESTURE_DRAW_O);
+            PRIVATE_SETTINGS.add(GESTURE_DRAW_M);
+            PRIVATE_SETTINGS.add(GESTURE_DRAW_W);
+            PRIVATE_SETTINGS.add(GESTURE_DRAW_S);
+            PRIVATE_SETTINGS.add(GESTURE_DRAW_ARROW_LEFT);
+            PRIVATE_SETTINGS.add(GESTURE_DRAW_ARROW_RIGHT);
+            PRIVATE_SETTINGS.add(GESTURE_ONE_FINGER_SWIPE_UP);
+            PRIVATE_SETTINGS.add(GESTURE_ONE_FINGER_SWIPE_RIGHT);
+            PRIVATE_SETTINGS.add(GESTURE_ONE_FINGER_SWIPE_DOWN);
+            PRIVATE_SETTINGS.add(GESTURE_ONE_FINGER_SWIPE_LEFT);
+            PRIVATE_SETTINGS.add(GESTURE_TWO_FINGER_SWIPE);
+            PRIVATE_SETTINGS.add(ADAPTIVE_PLAYBACK_ENABLED);
+            PRIVATE_SETTINGS.add(ADAPTIVE_PLAYBACK_TIMEOUT);
+            PRIVATE_SETTINGS.add(TORCH_POWER_BUTTON_GESTURE);
+            PRIVATE_SETTINGS.add(VOLBTN_MUSIC_CONTROLS);
+            PRIVATE_SETTINGS.add(RINGTONE_VIBRATION_PATTERN);
+            PRIVATE_SETTINGS.add(NOTIFICATION_VIBRATION_PATTERN);
+            PRIVATE_SETTINGS.add(SHOW_BATTERY_ICON);
+            PRIVATE_SETTINGS.add(SMART_5G);
+            PRIVATE_SETTINGS.add(HIGH_TOUCH_POLLING_RATE_ENABLE);
+            PRIVATE_SETTINGS.add(HIGH_TOUCH_SENSITIVITY_ENABLE);
+>>>>>>> e90dba51cc65 (lineage: Introduce high touch polling rate feature control)
         }
 
         /**
@@ -14514,6 +14559,12 @@ public final class Settings {
          * @hide
          */
         public static final String HIDE_PRIVATESPACE_ENTRY_POINT = "hide_privatespace_entry_point";
+
+	/**
+         * Whether touch hovering is enabled on supported hardware
+         * @hide
+         */
+        public static final String FEATURE_TOUCH_HOVERING = "feature_touch_hovering";
 
         /**
          * Whether or not secure windows should be disabled. This only works on debuggable builds.
